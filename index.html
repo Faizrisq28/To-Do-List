@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>To-Do List</title>
+</head>
+<body>
+    <div class="container"> 
+        <!-- <div class="profile">
+            <img src="profile.jpg" alt="">
+            <p>
+                Welcome to To-Do List <br>
+                Nama : Muhammad Faiz Risqullah <br>
+                Position : Employee
+            </p>
+        </div> -->
+        <!-- Input -->
+        <div class="header">
+            <h2>To-Do List</h2>
+            <!-- <button class="profile-btn">Profile</button> -->
+        </div>
+        <div class="container-input">
+                <div class="input">
+                    <label for="">Task</label>
+                    <input type="text" placeholder="Add To-Do" id="input">
+                </div>
+                <div class="input">
+                    <label for="">Deadline</label>
+                    <input type="date" placeholder="Deadline" id="deadline">
+                </div>
+                <div class="input2">
+                    <label for="">Category</label>
+                    <div class="select-wrapper1">
+                        <input placeholder="Add Category" id="categoryInput" readonly>
+                        <img src="./picture/down-arrow.png" alt="dropdown" class="dropdown">
+                        <ul id="categoryList" class="dropdown-category">
+                            <li data-value="Personal">Personal</li>
+                            <li data-value="Work">Work</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="input2">
+                    <label for="">Priority</label>
+                    <div class="select-wrapper">
+                        <input placeholder="Add Priority" id="priorityInput" readonly>
+                        <img src="./picture/down-arrow.png" alt="dropdown" class="dropdown2">
+                        <ul id="priorityList" class="dropdown-priority">
+                            <li data-value="Low">Low</li>
+                            <li data-value="Medium">Medium</li>
+                            <li data-value="High">High</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+                <div class="button-todo">
+                    <button type="submit" onclick="addTodo()">Add to-do</button>
+                </div>
+            <!-- <div class="filter-todo">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="Personal">Personal</button>
+                    <button class="filter-btn" data-filter="Work">Work</button>
+                    <button class="filter-btn" data-filter="Low">Low</button>
+                    <button class="filter-btn" data-filter="Medium">Medium</button>
+                    <button class="filter-btn" data-filter="High">High</button>
+                </div> -->
+
+
+            <!-- List  -->
+            <div class="list-container">
+                <ul id="listContainer">
+                    <!-- <li class="checked">task 1</li>
+                    <li>task 2</li> -->
+                </ul>
+            </div>
+            
+        </div>
+        <script src="main.js"></script>
+</body>
+</html>
